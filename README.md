@@ -22,11 +22,17 @@ npm run typecheck
 - `src/lib/store.tsx` 端末への保存
 - `src/app/` 画面
 
-## App Store への提出
+## TestFlight と App Store
 
 Apple Developer Program(有料)と Expo のアカウントが必要です。Mac がなくてもクラウドでビルドできます。
 
-1. `app.json` の `name` を正式名称に変え、`ios.bundleIdentifier` を追加する(例: `com.自分のドメイン.setlog`。公開後は変更不可)
-2. `npx eas-cli@latest build --platform ios --profile production`
-3. `npx eas-cli@latest submit --platform ios`
-4. App Store Connect で説明文、スクリーンショット、プライバシーポリシーのURLを登録し、審査に出す
+```bash
+npx eas-cli@latest login
+npx eas-cli@latest init
+npx eas-cli@latest build --platform ios --profile production --auto-submit
+```
+
+- `init` は `app.json` に Expo のプロジェクトIDを書き込むので、その変更はコミットする
+- ビルド後は App Store Connect に自動で送られ、処理が終わると TestFlight で使える
+- `ios.bundleIdentifier` は、一度アップロードすると同じアプリでは変更できない
+- 公開するときは、App Store Connect で説明文、スクリーンショット、プライバシーポリシーのURLを登録し、審査に出す

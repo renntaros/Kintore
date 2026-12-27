@@ -1,13 +1,14 @@
 {
   "expo": {
     "name": "セットログ",
-    "slug": "setlog",
+    "slug": "kintore",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "scheme": "setlog",
+    "scheme": "kintore",
     "userInterfaceStyle": "automatic",
     "ios": {
+      "bundleIdentifier": "com.renntaros.kintore",
       "supportsTablet": false,
       "infoPlist": {
         "CFBundleDevelopmentRegion": "ja",
