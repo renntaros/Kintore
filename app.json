@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "セットログ",
+    "slug": "setlog",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "setlog",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "CFBundleDevelopmentRegion": "ja",
+        "ITSAppUsesNonExemptEncryption": false,
+        "RCTAsyncStorageExcludeFromBackup": false
+      }
+    },
+    "web": { "output": "single", "favicon": "./assets/favicon.png" },
+    "plugins": ["expo-router"]
+  }
+}
